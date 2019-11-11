@@ -1,4 +1,4 @@
-# The RecordPlayer package allows you to play bundled sound effects with ease. 
+The RecordPlayer package allows you to play bundled sound effects with ease. 
 
 ## Usage
 How to use the class
