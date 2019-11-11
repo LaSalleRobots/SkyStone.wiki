@@ -29,7 +29,7 @@ Then use ```recordPlayer.getSounds();``` to get an array of strings that contain
 - "ss_power_up"
 - "ss_r2d2_up"
 - "ss_roger_roger"
-- "ss_siren",
+- "ss_siren"
 - "ss_wookie"
 
 ### Play a sound effect
