@@ -31,3 +31,22 @@ Movement Methods
 - `moveForwardsRight()` moves the robot diagonally Forwards and right
 - `rotateLeft()` rotates the robot left around the center of the robot
 - `rotateRight()` rotates the robot right around the center of the robot
+
+### Sample
+```java
+RoboHelper robot = new RoboHelper(hardwareMap, runtime);
+robot.moveBackwards()
+robot.runFor(2)
+robot.togglePlateGrabber()
+robot.moveForwards()
+robot.runFor(2)
+robot.togglePlateGrabber()
+robot.moveRight()
+robot.runFor(5)
+```
+1. Creates helper object
+2. Moves robot backwards for 2 seconds
+3. Moves the plate grabber down
+4. Moves robot forwards for 2 seconds
+5. Moves the plate grabber up
+6. drives right for 5 seconds
