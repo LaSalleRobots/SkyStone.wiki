@@ -31,6 +31,8 @@ Movement Methods
 - `moveForwardsRight()` moves the robot diagonally Forwards and right
 - `rotateLeft()` rotates the robot left around the center of the robot
 - `rotateRight()` rotates the robot right around the center of the robot
+- `slowScanRight()` rotates the robot at 25% power to the right around the center of the robot
+- `slowScanLeft()` rotates the robot at 25% power to the left around the center of the robot
 
 ### Sample
 ```java
