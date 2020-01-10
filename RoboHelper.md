@@ -17,6 +17,7 @@ Basic Methods
 - `powerOff()` turns the motors off
 - `applyPower()` useful when using custom power settings and you need to apply them to the motors
 - `runFor(s)` runs any previous motor positions for given time in seconds
+- `runDist(dist)` runs any previous motor positions for given distance, uses `fixionCoef` to calculate the time required
 
 Movement Methods
 
